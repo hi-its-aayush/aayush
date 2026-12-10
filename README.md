@@ -71,4 +71,4 @@ aayush/
 
 ## Contact
 
-**aayush@aayush.com.au** · [linkedin.com/in/aayushacharya](https://linkedin.com/in/aayushacharya) · [github.com/hi-its-aayush](https://github.com/hi-its-aayush)
+**aayush.acharya@outlook.com.au** · [linkedin.com/in/aayushacharya](https://linkedin.com/in/aayushacharya) · [github.com/hi-its-aayush](https://github.com/hi-its-aayush)
