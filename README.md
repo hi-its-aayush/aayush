@@ -18,7 +18,7 @@ This repository is the root. All other properties branch off it:
 | [kb.aayush.com.au](https://kb.aayush.com.au) | 153-article IT troubleshooting knowledge base |
 | [pwcstock.aayush.com.au](https://pwcstock.aayush.com.au) | Live stock operations system — in active daily use |
 | [uni.aayush.com.au](https://uni.aayush.com.au) | BCA coursework portal — Manipal University Jaipur |
-| [aws.aayush.com.au](https://aws.aayush.com.au) | Aayush Web Services — local Sydney web development studio |
+| [acws.com.au](https://acws.com.au) | Aayush Cloud and Web Services — local Sydney web development studio |
 
 ---
 
