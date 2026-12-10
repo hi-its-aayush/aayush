@@ -40,13 +40,18 @@ This repository is the root. All other properties branch off it:
 ```text
 aayush/
 ├── index.html          # Main portfolio — all sections in a single page
+├── arcade.html         # Interactive arcade & mini-games view
+├── iso_office.html     # Isometric office interactive view
 ├── css/
 │   └── style.css       # Custom styles — glass panels, ticker, game cards, forms
 ├── js/
-│   └── script.js       # Games, uptime counter, contact form, mouse glow
+│   ├── script.js       # Games, uptime counter, contact form, mouse glow
+│   ├── floor-ops.js    # Isometric office interactions
+│   └── os-shell.js     # Shared Cmd+K command palette & OS ecosystem shell
 ├── assets/
 │   ├── images/         # Profile photo, favicon
 │   └── pdfs/           # Certification documents
+├── STYLE.md            # Ecosystem design & token specification
 └── CNAME               # Custom domain mapping → aayush.com.au
 ```
 
