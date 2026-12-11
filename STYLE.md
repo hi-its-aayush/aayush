@@ -126,4 +126,4 @@ A **lime-on-slate** design system for local Sydney small-business clients (tradi
 ## 4. Technical Rules for Contributors
 1. **No frameworks or build steps**: All sites are pure static HTML5, CSS3, and Vanilla JS (except `aayush.com.au` which uses the Tailwind CDN config).
 2. **Respect `prefers-reduced-motion: reduce`**: Disable keyframe animations and transitions when requested by the user's OS.
-3. **Never invent facts**: Keep real pricing, contact details (`0434 201 889`, `aayush.acharya@outlook.com.au`), and live project links accurate.
+3. **Never invent facts**: Keep real pricing, contact details (`0448 113 330`, `aayush.acharya@outlook.com.au`), and live project links accurate.
