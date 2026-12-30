@@ -13,10 +13,10 @@
   const NODES = [
     { id: 'HUB', label: 'Hub', title: 'AAYUSH_ACHARYA_OS', sub: 'Main portfolio & digital hub', url: 'https://aayush.com.au', group: 'OS Nodes' },
     { id: 'PROJECTS', label: 'Projects', title: 'IT Projects Portfolio', sub: 'M365, Entra ID, VLAN, DNS labs', url: 'https://projects.aayush.com.au', group: 'OS Nodes' },
-    { id: 'KB', label: 'KB', title: 'IT Knowledge Base', sub: '153 L1/L2 troubleshooting articles', url: 'https://kb.aayush.com.au', group: 'OS Nodes' },
+    { id: 'KB', label: 'KB', title: 'IT Knowledge Base', sub: '153 IT troubleshooting articles', url: 'https://kb.aayush.com.au', group: 'OS Nodes' },
     { id: 'UNI', label: 'Uni', title: 'BCA Study Portal', sub: 'MUJ coursework 2026–2029', url: 'https://uni.aayush.com.au', group: 'OS Nodes' },
-    { id: 'JOB_PREP', label: 'Job-Prep', title: 'IT Interview Prep', sub: 'Technical revision & commands', url: 'https://job-prep.aayush.com.au', group: 'OS Nodes' },
-    { id: 'AWS', label: 'ACWS', title: 'Aayush Cloud and Web Services', sub: 'Sydney local business web studio', url: 'https://acws.com.au', group: 'OS Nodes' },
+    { id: 'IT_SERVICES', label: 'IT Services', title: 'Aayush IT Services', sub: 'Sydney M365, Azure & IT support', url: 'https://it.acws.com.au', group: 'OS Nodes' },
+    { id: 'ACWS', label: 'ACWS', title: 'Aayush Creative Web Studio (ACWS)', sub: 'Sydney local business web studio', url: 'https://acws.com.au', group: 'OS Nodes' },
   ];
 
   const ITEMS = [
@@ -37,7 +37,7 @@
     {
       group: 'Labs & Credentials',
       title: 'Multi-VLAN 802.1Q Network Design',
-      sub: 'Inter-VLAN routing & L3 switching',
+      sub: 'Inter-VLAN routing & Layer-3 switching',
       badge: 'LAB',
       action: () => window.open('https://projects.aayush.com.au/vlan-design.html', '_blank', 'noopener'),
     },
@@ -57,17 +57,24 @@
     },
     {
       group: 'Quick Actions',
-      title: 'Copy Email (aayush.acharya@outlook.com.au)',
-      sub: 'Copy portfolio contact email to clipboard',
+      title: 'Copy Phone (0448 113 330)',
+      sub: 'Copy Sydney mobile number to clipboard',
+      badge: 'COPY',
+      copy: '0448113330',
+    },
+    {
+      group: 'Quick Actions',
+      title: 'Copy Personal Email (aayush.acharya@outlook.com.au)',
+      sub: 'Copy personal email to clipboard',
       badge: 'COPY',
       copy: 'aayush.acharya@outlook.com.au',
     },
     {
       group: 'Quick Actions',
-      title: 'Copy Phone (0448 113 330)',
-      sub: 'Copy Sydney mobile number to clipboard',
+      title: 'Copy Studio Email (aayush@acws.com.au)',
+      sub: 'Copy ACWS studio email to clipboard',
       badge: 'COPY',
-      copy: '0448113330',
+      copy: 'aayush@acws.com.au',
     },
     {
       group: 'Quick Actions',

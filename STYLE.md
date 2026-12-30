@@ -12,7 +12,7 @@ This document defines the visual systems, colour palettes, typography, layout to
 | `projects.aayush.com.au` | `IT-Projects-Portfolio/` | **System A: `AAYUSH_ACHARYA_OS`** |
 | `kb.aayush.com.au` | `Basic-IT-TroubleshootingKB/` | **System A: `AAYUSH_ACHARYA_OS`** |
 | `uni.aayush.com.au` | `Bachelor Of Computer Application 2026-2029/` | **System A: `AAYUSH_ACHARYA_OS`** |
-| `job-prep.aayush.com.au` | `IT-Job-Preparation/` | **System A: `AAYUSH_ACHARYA_OS`** |
+| `it.acws.com.au` | `it-services/` | **System A: `AAYUSH_ACHARYA_OS`** |
 | `aayushacharya.com.au` | `webpage/` | **System A: `AAYUSH_ACHARYA_OS`** |
 | `acws.com.au` (Local Web Studio) | `aws/` | **System B: Lime-on-Slate (`AWS`)** |
 
@@ -63,7 +63,7 @@ A dark, terminal-OS interface inspired by `fastfetch` and developer tooling.
 
 ---
 
-## 3. System B — Aayush Cloud and Web Services (`acws.com.au`)
+## 3. System B — Aayush Creative Web Studio (`acws.com.au`)
 
 A **lime-on-slate** design system for local Sydney small-business clients (tradies, cafés, clinics, local operators). Automatic dark mode follows `@media (prefers-color-scheme: dark)` with no manual toggle.
 

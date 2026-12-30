@@ -16,8 +16,8 @@ This repository is the root hub of the `aayush.com.au` ecosystem:
 | Property | Purpose |
 |---|---|
 | [projects.aayush.com.au](https://projects.aayush.com.au) | Enterprise IT lab builds — M365, Entra ID, Intune, VLAN, DNS |
-| [kb.aayush.com.au](https://kb.aayush.com.au) | 153-article L1/L2 IT troubleshooting knowledge base |
-| [job-prep.aayush.com.au](https://job-prep.aayush.com.au) | Interactive IT support interview & revision guide |
+| [kb.aayush.com.au](https://kb.aayush.com.au) | 153-article IT troubleshooting knowledge base |
+| [it.acws.com.au](https://it.acws.com.au) | Aayush IT Services — Sydney M365, Azure & small-business IT support |
 | [pwcstock.aayush.com.au](https://pwcstock.aayush.com.au) | Live beverage inventory & stock operations portal |
 | [uni.aayush.com.au](https://uni.aayush.com.au) | BCA coursework portal — Manipal University Jaipur |
 | [acws.com.au](https://acws.com.au) | Aayush Creative Web Studio — Sydney local business web studio |
