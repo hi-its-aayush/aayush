@@ -11,12 +11,12 @@
   const isHub = moduleName === 'HUB';
 
   const NODES = [
-    { id: 'HUB', label: 'Hub', title: 'AAYUSH_ACHARYA_OS', sub: 'Personal hub — Sydney', url: 'https://aayush.com.au', group: 'OS Nodes' },
-    { id: 'ACWS', label: 'ACWS', title: 'Aayush Creative Web Studio (ACWS)', sub: 'Websites for Sydney local businesses', url: 'https://acws.com.au', group: 'OS Nodes' },
-    { id: 'IT', label: 'Aayush IT', title: 'Aayush IT Services', sub: 'Managed IT, Microsoft 365 & cloud support', url: 'https://it.acws.com.au', group: 'OS Nodes' },
-    { id: 'PROJECTS', label: 'Projects', title: 'IT Infrastructure Labs', sub: 'M365, Entra ID, VLAN, DNS builds', url: 'https://projects.aayush.com.au', group: 'OS Nodes' },
-    { id: 'KB', label: 'KB', title: 'IT Knowledge Base', sub: '153 technical troubleshooting articles', url: 'https://kb.aayush.com.au', group: 'OS Nodes' },
-    { id: 'UNI', label: 'Uni', title: 'BCA Study Portal', sub: 'Online Manipal coursework (exp. 2029)', url: 'https://uni.aayush.com.au', group: 'OS Nodes' },
+    { id: 'HUB', label: 'Hub', title: 'AAYUSH_ACHARYA_OS', sub: 'Main portfolio & digital hub', url: 'https://aayush.com.au', group: 'OS Nodes' },
+    { id: 'PROJECTS', label: 'Projects', title: 'IT Projects Portfolio', sub: 'M365, Entra ID, VLAN, DNS labs', url: 'https://projects.aayush.com.au', group: 'OS Nodes' },
+    { id: 'KB', label: 'KB', title: 'IT Knowledge Base', sub: '153 L1/L2 troubleshooting articles', url: 'https://kb.aayush.com.au', group: 'OS Nodes' },
+    { id: 'UNI', label: 'Uni', title: 'BCA Study Portal', sub: 'MUJ coursework 2026–2029', url: 'https://uni.aayush.com.au', group: 'OS Nodes' },
+    { id: 'JOB_PREP', label: 'Job-Prep', title: 'IT Interview Prep', sub: 'Technical revision & commands', url: 'https://job-prep.aayush.com.au', group: 'OS Nodes' },
+    { id: 'AWS', label: 'ACWS', title: 'Aayush Cloud and Web Services', sub: 'Sydney local business web studio', url: 'https://acws.com.au', group: 'OS Nodes' },
   ];
 
   const ITEMS = [
@@ -37,7 +37,7 @@
     {
       group: 'Labs & Credentials',
       title: 'Multi-VLAN 802.1Q Network Design',
-      sub: 'Inter-VLAN routing & segmented switching',
+      sub: 'Inter-VLAN routing & L3 switching',
       badge: 'LAB',
       action: () => window.open('https://projects.aayush.com.au/vlan-design.html', '_blank', 'noopener'),
     },
@@ -50,24 +50,24 @@
     },
     {
       group: 'Labs & Credentials',
-      title: 'Credentials & Certifications',
-      sub: 'Verified Microsoft, Cisco, CompTIA & Google PDFs',
+      title: 'Certifications & Skills Vault',
+      sub: 'Microsoft & IT credentials on aayush.com.au',
       badge: 'CERTS',
-      action: () => window.open('https://aayush.com.au/#credentials', '_self'),
+      action: () => window.open('https://aayush.com.au/#skills', '_blank', 'noopener'),
     },
     {
       group: 'Quick Actions',
-      title: 'Copy Email (hello@acws.com.au)',
-      sub: 'Copy direct email to clipboard',
+      title: 'Copy Email (aayush.acharya@outlook.com.au)',
+      sub: 'Copy portfolio contact email to clipboard',
       badge: 'COPY',
-      copy: 'hello@acws.com.au',
+      copy: 'aayush.acharya@outlook.com.au',
     },
     {
       group: 'Quick Actions',
-      title: 'Copy Phone (0434 201 889)',
-      sub: 'Copy Sydney phone number to clipboard',
+      title: 'Copy Phone (0448 113 330)',
+      sub: 'Copy Sydney mobile number to clipboard',
       badge: 'COPY',
-      copy: '0434201889',
+      copy: '0448113330',
     },
     {
       group: 'Quick Actions',
@@ -91,14 +91,14 @@
     .os-bar {
       position: relative;
       z-index: 1100;
-      background: #0B0D10;
-      border-bottom: 1px solid rgba(246, 245, 241, 0.1);
-      font-family: 'IBM Plex Mono', monospace;
-      color: #F6F5F1;
+      background: #0e0e0e;
+      border-bottom: 1px solid #30363D;
+      font-family: 'JetBrains Mono', monospace;
+      color: #e5e2e1;
       font-size: 12px;
     }
     .os-bar-inner {
-      max-width: 1280px;
+      max-width: 1440px;
       margin: 0 auto;
       padding: 8px 16px;
       display: flex;
@@ -114,26 +114,26 @@
       white-space: nowrap;
     }
     .os-brand-title {
-      color: #F6F5F1;
-      font-weight: 500;
+      color: #22C55E;
+      font-weight: 700;
       letter-spacing: -0.02em;
     }
     .os-status {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      color: #84cc16;
+      color: #22C55E;
       font-size: 11px;
-      border: 1px solid rgba(132, 204, 22, 0.3);
-      background: rgba(132, 204, 22, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      background: rgba(34, 197, 94, 0.08);
       padding: 2px 8px;
-      border-radius: 999px;
+      border-radius: 2px;
     }
     .os-status-dot {
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #84cc16;
+      background: #22C55E;
       animation: os-pulse 2s infinite;
     }
     @keyframes os-pulse {
@@ -147,44 +147,44 @@
       flex-wrap: wrap;
     }
     .os-node-link {
-      color: #91908A;
+      color: #8B949E;
       text-decoration: none;
       padding: 3px 8px;
       border: 1px solid transparent;
-      border-radius: 999px;
+      border-radius: 2px;
       transition: color 0.15s, border-color 0.15s, background 0.15s;
     }
     .os-node-link:hover {
-      color: #F6F5F1;
-      border-color: rgba(246, 245, 241, 0.14);
-      background: #161A22;
+      color: #e5e2e1;
+      border-color: #30363D;
+      background: #201f1f;
     }
     .os-node-link.active {
-      color: #84cc16;
-      border-color: rgba(132, 204, 22, 0.4);
-      background: rgba(132, 204, 22, 0.08);
+      color: #22C55E;
+      border-color: rgba(34, 197, 94, 0.4);
+      background: rgba(34, 197, 94, 0.08);
     }
     .os-cmd-trigger {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: 'JetBrains Mono', monospace;
       font-size: 11px;
-      color: #C7C6C1;
-      background: #161A22;
-      border: 1px solid rgba(246, 245, 241, 0.14);
-      padding: 5px 11px;
-      border-radius: 999px;
+      color: #e5e2e1;
+      background: #1c1b1b;
+      border: 1px solid #30363D;
+      padding: 4px 9px;
+      border-radius: 2px;
       cursor: pointer;
-      transition: border-color 0.15s, color 0.15s;
+      transition: border-color 0.15s, box-shadow 0.15s;
     }
     .os-cmd-trigger:hover {
-      border-color: rgba(132, 204, 22, 0.55);
-      color: #F6F5F1;
+      border-color: #22C55E;
+      box-shadow: 0 0 12px rgba(34, 197, 94, 0.15);
     }
     .os-kbd {
-      color: #84cc16;
-      font-weight: 500;
+      color: #22C55E;
+      font-weight: 700;
     }
 
     /* Spotlight Command Palette */
@@ -192,57 +192,56 @@
       position: fixed;
       inset: 0;
       z-index: 9999;
-      background: rgba(8, 9, 12, 0.76);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      background: rgba(8, 8, 8, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       display: none;
       align-items: flex-start;
       justify-content: center;
       padding: 12vh 16px 16px;
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: 'JetBrains Mono', monospace;
     }
     .os-pal-backdrop.open {
       display: flex;
     }
     .os-pal-modal {
       width: 100%;
-      max-width: 600px;
-      background: rgba(22, 26, 34, 0.96);
-      border: 1px solid rgba(246, 245, 241, 0.14);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
-      border-radius: 16px;
+      max-width: 620px;
+      background: rgba(25, 25, 25, 0.94);
+      border: 1px solid #30363D;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 24px rgba(34, 197, 94, 0.12);
+      border-radius: 2px;
       overflow: hidden;
     }
     .os-pal-head {
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 14px 16px;
-      border-bottom: 1px solid rgba(246, 245, 241, 0.1);
-      background: #111419;
+      padding: 12px 14px;
+      border-bottom: 1px solid #30363D;
+      background: #131313;
     }
     .os-pal-prompt {
-      color: #84cc16;
-      font-weight: 500;
-      font-size: 12px;
+      color: #22C55E;
+      font-weight: 700;
+      font-size: 13px;
     }
     .os-pal-input {
       flex: 1;
       background: transparent;
       border: none;
       outline: none;
-      color: #F6F5F1;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px;
+      color: #e5e2e1;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
     }
     .os-pal-input::placeholder {
-      color: #91908A;
+      color: #8B949E;
     }
     .os-pal-esc {
-      font-size: 10px;
-      color: #91908A;
-      border: 1px solid rgba(246, 245, 241, 0.14);
-      border-radius: 6px;
+      font-size: 11px;
+      color: #8B949E;
+      border: 1px solid #30363D;
       padding: 2px 6px;
       cursor: pointer;
     }
@@ -255,7 +254,7 @@
       font-size: 10px;
       text-transform: uppercase;
       letter-spacing: 0.12em;
-      color: #91908A;
+      color: #8B949E;
       padding: 8px 10px 4px;
     }
     .os-pal-item {
@@ -263,20 +262,19 @@
       text-align: left;
       background: transparent;
       border: 1px solid transparent;
-      border-radius: 10px;
       padding: 9px 10px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       cursor: pointer;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      color: #F6F5F1;
+      font-family: 'JetBrains Mono', monospace;
+      color: #e5e2e1;
     }
     .os-pal-item:hover,
     .os-pal-item.selected {
-      background: #1E232E;
-      border-color: rgba(132, 204, 22, 0.45);
+      background: #201f1f;
+      border-color: rgba(34, 197, 94, 0.45);
     }
     .os-pal-title {
       font-size: 13px;
@@ -285,41 +283,38 @@
     }
     .os-pal-sub {
       font-size: 11px;
-      color: #91908A;
+      color: #8B949E;
       display: block;
       margin-top: 2px;
     }
     .os-pal-badge {
-      font-family: 'IBM Plex Mono', monospace;
       font-size: 10px;
-      color: #C7C6C1;
-      border: 1px solid rgba(246, 245, 241, 0.14);
-      border-radius: 999px;
-      padding: 2px 8px;
+      color: #adc6ff;
+      border: 1px solid #30363D;
+      padding: 2px 7px;
       white-space: nowrap;
     }
     .os-pal-foot {
-      padding: 10px 16px;
-      border-top: 1px solid rgba(246, 245, 241, 0.1);
-      background: #111419;
+      padding: 8px 14px;
+      border-top: 1px solid #30363D;
+      background: #0e0e0e;
       display: flex;
       justify-content: space-between;
       font-size: 11px;
-      color: #91908A;
+      color: #8B949E;
     }
     .os-toast {
       position: fixed;
       bottom: 20px;
       right: 20px;
       z-index: 10000;
-      background: #161A22;
-      color: #F6F5F1;
-      border: 1px solid rgba(132, 204, 22, 0.5);
-      border-radius: 999px;
-      font-family: 'IBM Plex Mono', monospace;
+      background: #131313;
+      color: #22C55E;
+      border: 1px solid #22C55E;
+      font-family: 'JetBrains Mono', monospace;
       font-size: 12px;
-      padding: 8px 16px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      padding: 8px 14px;
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.18);
       display: none;
     }
     .os-toast.show {
@@ -373,8 +368,8 @@
   backdrop.innerHTML = `
     <div class="os-pal-modal">
       <div class="os-pal-head">
-        <span class="os-pal-prompt">aayush@sydney:~$</span>
-        <input type="text" class="os-pal-input" id="osPalInput" placeholder="Jump to venture, lab, credential, or copy contact..." autocomplete="off" />
+        <span class="os-pal-prompt">root@aayush:~$</span>
+        <input type="text" class="os-pal-input" id="osPalInput" placeholder="Jump to subdomain, lab, cert, or copy contact..." autocomplete="off" />
         <span class="os-pal-esc" id="osPalEsc">ESC</span>
       </div>
       <div class="os-pal-list" id="osPalList"></div>
