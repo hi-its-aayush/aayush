@@ -859,3 +859,143 @@ initScrollReveals();
     loop();
   }
 })();
+
+
+// ════════════════════════════════════════════════
+// GAME_ROOM TERMINAL FX — Matrix Rain + CRT Mode
+// ════════════════════════════════════════════════
+(function () {
+  const MATRIX_KEY = 'aayush_matrix_rain';
+  const CRT_KEY = 'aayush_crt_mode';
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const matrixBtns = Array.from(document.querySelectorAll('[data-fx-toggle="matrix"]'));
+  const crtBtns = Array.from(document.querySelectorAll('[data-fx-toggle="crt"]'));
+
+  // CRT overlay element (pure CSS, pointer-events: none)
+  let crtOverlay = document.getElementById('crt-mode-overlay');
+  if (!crtOverlay) {
+    crtOverlay = document.createElement('div');
+    crtOverlay.id = 'crt-mode-overlay';
+    crtOverlay.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(crtOverlay);
+  }
+
+  // Matrix rain canvas behind content
+  let canvas = document.getElementById('matrix-rain-canvas');
+  if (!canvas) {
+    canvas = document.createElement('canvas');
+    canvas.id = 'matrix-rain-canvas';
+    canvas.setAttribute('aria-hidden', 'true');
+    document.body.insertBefore(canvas, document.body.firstChild);
+  }
+  const ctx = canvas.getContext('2d');
+  const CHARS = 'アイウエオカキクケコサシスセソタチツテトナニヌネノ0123456789AAYUSH';
+  const FONT_SIZE = 15;
+  let cols = 0;
+  let drops = [];
+  let matrixOn = false;
+  let crtOn = false;
+  let rafId = null;
+  let lastFrame = 0;
+  const FRAME_MS = 1000 / 30; // ~30fps cap for battery & smoothness
+
+  function resizeMatrix() {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    canvas.width = w;
+    canvas.height = h;
+    cols = Math.max(1, Math.floor(w / FONT_SIZE));
+    drops = Array.from({ length: cols }, () => Math.floor(Math.random() * (h / FONT_SIZE)));
+    if (matrixOn && reducedMotion) drawMatrixFrame(true);
+  }
+
+  function drawMatrixFrame(staticPass) {
+    if (!ctx) return;
+    if (staticPass) {
+      ctx.fillStyle = '#0b0d0b';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+    } else {
+      ctx.fillStyle = 'rgba(13, 13, 13, 0.12)';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+    }
+    ctx.fillStyle = '#22C55E';
+    ctx.font = `${FONT_SIZE}px "JetBrains Mono", monospace`;
+    for (let i = 0; i < cols; i++) {
+      const ch = CHARS[Math.floor(Math.random() * CHARS.length)];
+      const x = i * FONT_SIZE;
+      const y = drops[i] * FONT_SIZE;
+      ctx.fillText(ch, x, y);
+      if (y > canvas.height && Math.random() > 0.975) {
+        drops[i] = 0;
+      } else {
+        drops[i]++;
+      }
+    }
+  }
+
+  function matrixLoop(ts) {
+    if (!matrixOn || document.hidden || reducedMotion) {
+      rafId = null;
+      return;
+    }
+    rafId = requestAnimationFrame(matrixLoop);
+    if (ts - lastFrame < FRAME_MS) return;
+    lastFrame = ts;
+    drawMatrixFrame(false);
+  }
+
+  function setMatrix(on) {
+    matrixOn = !!on;
+    document.documentElement.classList.toggle('matrix-rain-on', matrixOn);
+    try { localStorage.setItem(MATRIX_KEY, matrixOn ? '1' : '0'); } catch (e) {}
+    matrixBtns.forEach(btn => {
+      btn.setAttribute('aria-pressed', matrixOn ? 'true' : 'false');
+      btn.textContent = matrixOn ? '[ MATRIX_RAIN: ON ]' : '[ MATRIX_RAIN: OFF ]';
+    });
+    if (matrixOn) {
+      resizeMatrix();
+      if (reducedMotion) {
+        drawMatrixFrame(true);
+      } else if (!rafId) {
+        lastFrame = 0;
+        rafId = requestAnimationFrame(matrixLoop);
+      }
+    } else {
+      if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+      if (ctx) ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+  }
+
+  function setCrt(on) {
+    crtOn = !!on;
+    document.documentElement.classList.toggle('crt-mode-on', crtOn);
+    try { localStorage.setItem(CRT_KEY, crtOn ? '1' : '0'); } catch (e) {}
+    crtBtns.forEach(btn => {
+      btn.setAttribute('aria-pressed', crtOn ? 'true' : 'false');
+      btn.textContent = crtOn ? '[ CRT_MODE: ON ]' : '[ CRT_MODE: OFF ]';
+    });
+  }
+
+  matrixBtns.forEach(btn => btn.addEventListener('click', () => setMatrix(!matrixOn)));
+  crtBtns.forEach(btn => btn.addEventListener('click', () => setCrt(!crtOn)));
+
+  window.addEventListener('resize', () => {
+    if (matrixOn) resizeMatrix();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && matrixOn && !reducedMotion && !rafId) {
+      lastFrame = 0;
+      rafId = requestAnimationFrame(matrixLoop);
+    }
+  });
+
+  // Restore saved states (default OFF)
+  let savedMatrix = false, savedCrt = false;
+  try {
+    savedMatrix = localStorage.getItem(MATRIX_KEY) === '1';
+    savedCrt = localStorage.getItem(CRT_KEY) === '1';
+  } catch (e) {}
+  setMatrix(savedMatrix);
+  setCrt(savedCrt);
+})();

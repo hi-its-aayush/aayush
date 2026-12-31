@@ -616,26 +616,37 @@
 
 
   <!-- ── GAME ROOM TEASER ───────────────────────── -->
-  <section class="mb-8">
+  <section id="game-room" class="mb-8">
     <div class="section-cmd"><span class="prompt">root@aayush:~$</span><span>./game_room.exe</span></div>
     <h2 class="section-heading">// Game_Room.exe</h2>
-    <a href="arcade.html" class="block glass p-6 -mt-2 group hover:border-terminal-green/50 transition-colors" style="border:1px solid var(--border-subtle,#30363D);">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div class="flex items-start gap-4">
-          <span class="material-symbols-outlined text-terminal-green text-3xl phosphor">stadia_controller</span>
-          <div>
-            <div class="font-bold text-base mb-1">Enter the Arcade <span class="text-text-muted font-mono text-xs">[2 modules]</span></div>
-            <p class="text-text-muted text-xs font-mono leading-relaxed max-w-md">
-              Speed Grid &middot; Tech Memory.
-              Browser games built from scratch in vanilla JavaScript.
-            </p>
-          </div>
-        </div>
-        <div class="flex items-center gap-1 text-terminal-green text-xs font-mono whitespace-nowrap self-start sm:self-center group-hover:translate-x-1 transition-transform">
-          LAUNCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+
+    <div class="glass p-5 md:p-6 -mt-2" style="border:1px solid var(--border-subtle,#30363D);">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-border-subtle">
+        <span class="text-[11px] font-mono text-text-muted uppercase tracking-widest">TERMINAL_FX</span>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" class="fx-toggle-btn" data-fx-toggle="matrix" aria-pressed="false">[ MATRIX_RAIN: OFF ]</button>
+          <button type="button" class="fx-toggle-btn" data-fx-toggle="crt" aria-pressed="false">[ CRT_MODE: OFF ]</button>
         </div>
       </div>
-    </a>
+
+      <a href="arcade.html" class="block p-4 bg-surface-container-low border border-border-subtle group hover:border-terminal-green transition-colors hover:no-underline">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-terminal-green text-3xl phosphor">stadia_controller</span>
+            <div>
+              <div class="font-bold text-base text-on-surface mb-1">Enter the Arcade <span class="text-text-muted font-mono text-xs">[2 modules]</span></div>
+              <p class="text-text-muted text-xs font-mono leading-relaxed max-w-md">
+                Speed Grid &middot; Tech Memory.
+                Browser games built from scratch in vanilla JavaScript.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-1 text-terminal-green text-xs font-mono whitespace-nowrap self-start sm:self-center group-hover:translate-x-1 transition-transform">
+            LAUNCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </div>
+        </div>
+      </a>
+    </div>
   </section>
 
 
