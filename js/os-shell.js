@@ -50,10 +50,10 @@
     },
     {
       group: 'Labs & Credentials',
-      title: 'Certifications & Skills Vault',
-      sub: 'Microsoft & IT credentials on aayush.com.au',
+      title: 'Education & Credentials',
+      sub: 'Verified Microsoft, Cisco, CompTIA & Google PDFs',
       badge: 'CERTS',
-      action: () => window.open('https://aayush.com.au/#skills', '_blank', 'noopener'),
+      action: () => window.open('https://aayush.com.au/#credentials', '_self'),
     },
     {
       group: 'Quick Actions',
@@ -134,7 +134,7 @@
       border: 1px solid rgba(34, 197, 94, 0.35);
       background: rgba(34, 197, 94, 0.08);
       padding: 2px 8px;
-      border-radius: 2px;
+      border-radius: 0;
     }
     .os-status-dot {
       width: 6px;
@@ -181,7 +181,7 @@
       background: #1c1b1b;
       border: 1px solid #30363D;
       padding: 4px 9px;
-      border-radius: 2px;
+      border-radius: 0;
       cursor: pointer;
       transition: border-color 0.15s, box-shadow 0.15s;
     }
@@ -217,7 +217,7 @@
       background: rgba(25, 25, 25, 0.94);
       border: 1px solid #30363D;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 24px rgba(34, 197, 94, 0.12);
-      border-radius: 2px;
+      border-radius: 0;
       overflow: hidden;
     }
     .os-pal-head {
