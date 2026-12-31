@@ -114,12 +114,16 @@
   <section id="arcade" class="mb-8">
     <div class="section-cmd"><span class="prompt">root@aayush:~$</span><span>./game_room.exe</span></div>
     <h2 class="section-heading">// Game_Room.exe</h2>
-    <div class="flex flex-wrap items-center justify-between gap-3 mb-6 -mt-3">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-4 -mt-3">
       <p class="text-text-muted text-xs font-mono">SYSTEM_STATUS: [ONLINE] // USER_AUTH: [GRANTED] // MODULES: [2_LOADED]</p>
       <div class="flex flex-wrap gap-2">
         <button type="button" class="fx-toggle-btn" data-fx-toggle="matrix" aria-pressed="false">[ MATRIX_RAIN: OFF ]</button>
         <button type="button" class="fx-toggle-btn" data-fx-toggle="crt" aria-pressed="false">[ CRT_MODE: OFF ]</button>
       </div>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-6 text-[11px] font-mono">
+      <span class="text-text-muted/70">// hint: ↑↑↓↓←→←→BA</span>
+      <span id="konami-output" class="text-terminal-green" aria-live="polite"></span>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">

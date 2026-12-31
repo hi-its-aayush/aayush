@@ -471,3 +471,42 @@ html.crt-mode-on .section-heading,
 html.crt-mode-on .text-terminal-green {
   text-shadow: 0 0 7px rgba(34, 197, 94, 0.42);
 }
+
+/* ═══════════════════════════════════════════════
+   KONAMI EASTER EGG — Glitch Pulse & Banner
+   ═══════════════════════════════════════════════ */
+@keyframes konami-glitch-kf {
+  0%, 100% { filter: none; transform: none; }
+  15% { filter: hue-rotate(45deg) contrast(1.25); transform: translateX(-2px); }
+  30% { filter: hue-rotate(-30deg) brightness(1.15); transform: translateX(2px); }
+  45% { filter: contrast(1.3); transform: translateX(-1px); }
+  65% { filter: brightness(1.1); transform: none; }
+}
+.konami-glitch {
+  animation: konami-glitch-kf 0.45s steps(2, end) 2;
+  border-color: #22C55E !important;
+  box-shadow: 0 0 24px rgba(34, 197, 94, 0.25);
+}
+#konami-toast {
+  position: fixed;
+  top: 76px;
+  right: 16px;
+  z-index: 9500;
+  background: #0e0e0e;
+  color: #22C55E;
+  border: 1px solid #22C55E;
+  border-radius: 0;
+  padding: 10px 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: none;
+  max-width: calc(100vw - 32px);
+}
+#konami-toast.show {
+  display: block;
+}
+@media (prefers-reduced-motion: reduce) {
+  .konami-glitch { animation: none !important; }
+}

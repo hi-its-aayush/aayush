@@ -999,3 +999,75 @@ initScrollReveals();
   setMatrix(savedMatrix);
   setCrt(savedCrt);
 })();
+
+
+// ════════════════════════════════════════════════
+// KONAMI CODE EASTER EGG (↑↑↓↓←→←→BA)
+// ════════════════════════════════════════════════
+(function () {
+  const SEQ = [
+    'arrowup', 'arrowup', 'arrowdown', 'arrowdown',
+    'arrowleft', 'arrowright', 'arrowleft', 'arrowright',
+    'b', 'a'
+  ];
+  const MSG = 'CHEAT_CODE_ACCEPTED // +30 LIVES';
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let pos = 0;
+  let activeTimer = null;
+
+  let toast = document.getElementById('konami-toast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'konami-toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+  }
+
+  function triggerKonami() {
+    const out = document.getElementById('konami-output');
+    const targetBox = document.querySelector('#game-room .glass') || document.getElementById('arcade');
+    if (activeTimer) clearTimeout(activeTimer);
+
+    if (targetBox) {
+      targetBox.classList.remove('konami-glitch');
+      void targetBox.offsetWidth;
+      targetBox.classList.add('konami-glitch');
+    }
+
+    toast.textContent = '';
+    toast.classList.add('show');
+
+    if (reducedMotion) {
+      toast.textContent = MSG;
+      if (out) out.textContent = MSG;
+    } else {
+      typeText(toast, MSG, 28);
+      if (out) typeText(out, MSG, 28);
+    }
+
+    if (typeof logMsg === 'function') {
+      logMsg(MSG, 'success');
+    }
+
+    activeTimer = setTimeout(() => {
+      if (targetBox) targetBox.classList.remove('konami-glitch');
+      toast.classList.remove('show');
+    }, 2600);
+  }
+
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    const key = (e.key || '').toLowerCase();
+    if (key === SEQ[pos]) {
+      pos++;
+      if (pos === SEQ.length) {
+        pos = 0;
+        triggerKonami();
+      }
+    } else {
+      pos = key === SEQ[0] ? 1 : 0;
+    }
+  });
+})();
