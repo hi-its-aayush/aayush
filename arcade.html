@@ -114,48 +114,7 @@
   <section id="arcade" class="mb-8">
     <div class="section-cmd"><span class="prompt">root@aayush:~$</span><span>./game_room.exe</span></div>
     <h2 class="section-heading">// Game_Room.exe</h2>
-    <p class="text-text-muted text-xs mb-6 font-mono -mt-4">SYSTEM_STATUS: [ONLINE] // USER_AUTH: [GRANTED] // MODULES: [3_LOADED]</p>
-
-    <!-- ═══ FLOOR_OPS — canvas game on the boardroom floor ═══ -->
-    <div class="glass p-5 flex flex-col gap-3">
-      <div class="flex flex-wrap justify-between items-center border-b border-border-subtle pb-3 gap-3">
-        <div class="flex items-center gap-2">
-          <span class="material-symbols-outlined text-primary text-base">meeting_room</span>
-          <h3 class="font-bold">Floor Ops</h3>
-          <span class="text-[10px] text-text-muted font-mono ml-1 hidden sm:inline">// a day on the boardroom floor &mdash; keep the bosses happy</span>
-        </div>
-        <div class="flex items-center gap-4 text-xs font-mono">
-          <span class="text-text-muted">CLOCK: <b id="fo2-clock" class="text-text-primary">9:00 AM</b></span>
-          <span class="text-terminal-green">SCORE: <b id="fo2-score">0</b></span>
-          <span class="text-text-muted">BEST: <b id="fo2-best" class="text-tertiary">0</b></span>
-        </div>
-      </div>
-
-      <div class="flex items-center gap-2 text-[11px] font-mono">
-        <span class="text-text-muted">BOSS</span>
-        <div class="fo2-bar"><i id="fo2-boss" style="width:80%"></i></div>
-        <b id="fo2-bosspct" class="text-text-muted">80%</b>
-      </div>
-
-      <div id="fo2-stage" class="relative w-full">
-        <canvas id="fo2-canvas" class="fo2-canvas" aria-label="Top-down boardroom floor game. Tap rooms to resolve AV faults, coffee orders and event reconfigs."></canvas>
-        <div class="fo2-ov" id="fo2-start">
-          <h2>Floor Ops</h2>
-          <p>You run the boardroom floor. <span style="color:#ffb4ab">AV breaks</span> (red) and
-          <span style="color:#f5d97a">coffee orders</span> (amber) pop in BR-1/2/3 &mdash; tap a room to walk over and sort it.
-          Keep the <span style="color:#8ab4ff">LIVE EVENT</span> feed alive, and brace for last-minute
-          <span style="color:#d8b4fe">room flips</span> in the hall. Keep the boss happy till 5 PM.</p>
-          <button class="fo2-btn" id="fo2-startBtn">CLOCK_IN</button>
-        </div>
-        <div class="fo2-ov hidden" id="fo2-over">
-          <h2 id="fo2-verdict">Day Over</h2>
-          <p id="fo2-result"></p>
-          <button class="fo2-btn" id="fo2-againBtn">NEW_SHIFT</button>
-        </div>
-      </div>
-
-      <div id="fo2-log" class="fo2-log"></div>
-    </div>
+    <p class="text-text-muted text-xs mb-6 font-mono -mt-4">SYSTEM_STATUS: [ONLINE] // USER_AUTH: [GRANTED] // MODULES: [2_LOADED]</p>
 
     <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
 
@@ -285,6 +244,5 @@
 </footer>
 
 <script src="js/script.js"></script>
-<script src="js/floor-ops.js" defer></script>
 </body>
 </html>

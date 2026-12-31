@@ -47,7 +47,6 @@ aayush/
 │   └── style.css       # Custom styles — glass panels, ticker, game cards, forms
 ├── js/
 │   ├── script.js       # Games, uptime counter, contact form, mouse glow
-│   ├── floor-ops.js    # Isometric office interactions
 │   └── os-shell.js     # Shared Cmd+K command palette & OS ecosystem shell
 ├── assets/
 │   ├── images/         # Profile photo and icons
